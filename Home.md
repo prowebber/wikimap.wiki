@@ -6,8 +6,7 @@
 - **T2** - The `page_id` of any page connected to T1
 
 ## Using the SQL Scripts
-Do the following to use/test the SQL:
+Refer to these links for full instructions for each SQL script:
 
-1. Choose a `T0` ID to test
-2. Enter the `T0` ID in the 'Master SQL.sql' script on the line(s) that say 'ENTER T0 ID HERE'
-3. Run the script to view the results
+1. [Master SQL.sql](https://github.com/prowebber/wikimap/wiki/Master-SQL)
+
