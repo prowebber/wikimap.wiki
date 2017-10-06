@@ -5,8 +5,17 @@
 - **T1** - The `page_id` of any page connected to T0
 - **T2** - The `page_id` of any page connected to T1
 
-## Using the SQL Scripts
+## SQL Scripts
 Refer to these links for full instructions for each SQL script:
 
 1. [Master SQL.sql](https://github.com/prowebber/wikimap/wiki/Master-SQL)
 
+
+## Database Tables
+
+### page_connections
+This table contains all of the connections for each `page_id`.
+
+A page connection is:
+1. Any page the article links to
+2. Any page that links to the article
