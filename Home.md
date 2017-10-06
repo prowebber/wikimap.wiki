@@ -6,7 +6,7 @@
 - **T2** - The `page_id` of any page connected to T1
 
 ## SQL Scripts
-Refer to these links for full instructions for each SQL script:
+Refer to these links for full instructions on each SQL script:
 
 1. [Master SQL.sql](https://github.com/prowebber/wikimap/wiki/Master-SQL)
 2. [Page Connections Count.sql](https://github.com/prowebber/wikimap/wiki/Pages-Connections-Count)
