@@ -1,5 +1,8 @@
-# Pages with the most connections
+# Pages Connections Count
 This page describes how this script works and provides instructions on how to use it.
+
+### What This Script Does
+Displays the top 500 pages with the most connections in the `page_links` table.
 
 ### Instructions
 1. Run the query.  No configuration required.
