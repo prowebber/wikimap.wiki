@@ -9,7 +9,7 @@
 Refer to these links for full instructions for each SQL script:
 
 1. [Master SQL.sql](https://github.com/prowebber/wikimap/wiki/Master-SQL)
-2. [Page Connections Count](https://github.com/prowebber/wikimap/wiki/Pages-Connections-Count)
+2. [Page Connections Count.sql](https://github.com/prowebber/wikimap/wiki/Pages-Connections-Count)
 
 
 ## Database Tables
