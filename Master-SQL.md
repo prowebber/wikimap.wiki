@@ -1,8 +1,10 @@
 # Master SQL
+This page describes how Master SQL works and provides instructions on how to use it.
 
-### Prerequisites
+### Instructions
 1. Specify the `page_id` (AKA `T0`) of the article you want to find connections
    - This `page_id` will go on all lines with the comment _ENTER T0 ID HERE_
+2. Run the query
 
 ### How the Script Works
 1. Search the `wikimap.page_connections` to find all `T0->T1` connections
