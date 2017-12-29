@@ -4,7 +4,7 @@ Specs for the en.wiki table dumps after removing all namespaces which are not '0
 **pagelinks**  
 Total: 16,169,206 [1]  
 Non-existing page titles: 3,999,678 [2]  
-12,169,528 - Existing page titles
+12,169,528 - Existing page titles  
 Page Links from IDs which are redirects: 1,809,245 [3]  
 
 
